@@ -1,0 +1,6 @@
+name: ai_work_env
+description: AI Work Assistant simulation environment
+tasks:
+  - email_triage
+  - data_cleaning
+  - customer_support
